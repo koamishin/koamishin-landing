@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="Terms of Use — Koamishin Collective"
+  description="Terms governing the use of koamishin.com, our articles, and references to our open-source software."
+  noAds={true}
+>
+  <main class="wrap legal-page">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <span>Terms of Use</span>
+    </nav>
+
+    <p class="kicker">Legal</p>
+    <h1 class="page-title">Terms of Use</h1>
+    <p class="meta">Last updated: December 27, 2026</p>
+
+    <section class="prose-block">
+      <h2>Use of This Site</h2>
+      <p>
+        By accessing <code>koamishin.com</code>, you agree to use the site lawfully and without
+        attempting to disrupt, scrape abusively, or compromise its availability or security.
+      </p>
+    </section>
+
+    <section class="prose-block">
+      <h2>Content &amp; Open-Source Licenses</h2>
+      <p>
+        Articles, brand assets, and editorial copy published on <code>koamishin.com</code> belong
+        to the Koamishin Collective unless otherwise noted. You may share links and brief excerpts
+        with proper attribution.
+      </p>
+      <p>
+        Each open-source repository linked from this site is governed by the license file
+        included in that repository on GitHub.
+      </p>
+    </section>
+
+    <section class="prose-block">
+      <h2>Disclaimer</h2>
+      <p>
+        Content on this site is provided on an "as is" basis for educational and informational
+        purposes. While we strive for accuracy, we make no warranties regarding completeness or
+        fitness for a particular purpose.
+      </p>
+    </section>
+
+    <section class="prose-block">
+      <h2>Changes &amp; Contact</h2>
+      <p>
+        We may update these terms occasionally as our projects evolve. Questions may be sent to
+        <a href="mailto:rui@koamishin.com">rui@koamishin.com</a>.
+      </p>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .legal-page {
+    max-width: 780px;
+    padding-top: clamp(6rem, 10vw, 8.5rem);
+    padding-bottom: clamp(2rem, 5vw, 4rem);
+  }
+  .crumbs {
+    display: flex;
+    gap: 0.5rem;
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+  }
+  .crumbs a:hover { color: var(--ink); text-decoration: underline; }
+  .page-title {
+    font-family: var(--display);
+    font-size: clamp(2rem, 4.5vw, 3.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin-top: 0.85rem;
+    color: var(--ink);
+  }
+  .meta {
+    margin-top: 0.75rem;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .prose-block {
+    margin-top: 2rem;
+    padding-top: 1.75rem;
+    border-top: var(--hair);
+  }
+  .prose-block h2 {
+    font-family: var(--display);
+    font-size: 1.35rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+    color: var(--ink);
+  }
+  .prose-block p {
+    margin-bottom: 0.9rem;
+    color: var(--ink-soft);
+  }
+  .prose-block a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    color: var(--ink);
+  }
+  .prose-block a:hover { opacity: 0.72; }
+  code {
+    font-family: var(--mono);
+    font-size: 0.9em;
+    background: var(--cream-2);
+    padding: 0.1rem 0.4rem;
+    border-radius: 6px;
+  }
+</style>

@@ -7,11 +7,13 @@ interface Props {
   title?: string;
   description?: string;
   image?: string;
+  noAds?: boolean;
 }
 const {
   title = 'Koamishin — Open Source Laravel Collective',
   description = 'Koamishin is a growing collective of Laravel artisans — engineers and designers devoted to craft, clarity, and open-source work.',
   image = '/og-image.png',
+  noAds = false,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, 'https://koamishin.com');
@@ -25,6 +27,15 @@ const imageURL = new URL(image, 'https://koamishin.com');
   <title>{title}</title>
   <meta name="description" content={description} />
   <meta name="theme-color" content="#3C4D3D" />
+  <meta name="google-adsense-account" content="ca-pub-6819641520484263" />
+  {!noAds && (
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6819641520484263"
+      crossorigin="anonymous"
+      is:inline
+    ></script>
+  )}
   <link rel="canonical" href={canonicalURL} />
   <link rel="alternate" type="application/rss+xml" title="Koamishin Journal" href="/rss.xml" />
   <link rel="sitemap" href="/sitemap.xml" />

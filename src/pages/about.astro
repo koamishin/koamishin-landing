@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="About — Koamishin Collective"
+  description="Learn about Koamishin, an open-source Laravel collective crafting educational platforms, starter kits, and developer tools."
+>
+  <main class="wrap legal-page">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <span>About</span>
+    </nav>
+
+    <p class="kicker">About Koamishin</p>
+    <h1 class="page-title">Craft, clarity, and software built in the open.</h1>
+    <p class="lead">
+      Koamishin is an independent collective of engineers and designers building
+      reliable Laravel applications, learning systems, and open-source developer tooling.
+    </p>
+
+    <section class="prose-block">
+      <h2>What We Build</h2>
+      <p>
+        We focus on software that solves real operational and educational problems without
+        unnecessary complexity. Every tool we ship favors readable architecture, predictable
+        defaults, and clear documentation so teams can adopt and extend it with confidence.
+      </p>
+      <ul>
+        <li>
+          <strong><a href="https://lsi.koamishin.com/" target="_blank" rel="noopener">LSI (Learning Systems Intelligence)</a></strong> —
+          A school-ready learning and assessment platform with tenant-isolated workspaces,
+          spaced-repetition study tools, and human-in-the-loop AI grading drafts.
+        </li>
+        <li>
+          <strong><a href="https://lsi.koamishin.com/blog" target="_blank" rel="noopener">LSI Guides</a></strong> —
+          Free, original study and teaching guides covering formative assessment, spaced repetition,
+          SQL, Git, computer networking, and Python.
+        </li>
+        <li>
+          <strong><a href="https://github.com/koamishin/KoamiStarterKit" target="_blank" rel="noopener">KoamiStarterKit</a></strong> —
+          Our opinionated Laravel starter kit built for rapid, maintainable product shipping.
+        </li>
+        <li>
+          <strong><a href="https://opensinop.koamishin.com/" target="_blank" rel="noopener">OpenSinop</a></strong> —
+          Bounded departmental finance orchestration architecture with explicit human approval gates.
+        </li>
+      </ul>
+    </section>
+
+    <section class="prose-block">
+      <h2>Editorial &amp; Open-Source Standards</h2>
+      <p>
+        Everything published on our <a href="/blog/">Journal</a> and across
+        <a href="https://lsi.koamishin.com/blog" target="_blank" rel="noopener">LSI Guides</a>
+        is written from hands-on engineering and classroom experience. We prioritize practical
+        examples, verified code snippets, and plain-language explanations over filler content.
+      </p>
+      <p>
+        Questions, corrections, or collaboration ideas? Reach out anytime via our
+        <a href="/contact/">Contact page</a> or email
+        <a href="mailto:rui@koamishin.com">rui@koamishin.com</a>.
+      </p>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .legal-page {
+    max-width: 780px;
+    padding-top: clamp(6rem, 10vw, 8.5rem);
+    padding-bottom: clamp(2rem, 5vw, 4rem);
+  }
+  .crumbs {
+    display: flex;
+    gap: 0.5rem;
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+  }
+  .crumbs a:hover { color: var(--ink); text-decoration: underline; }
+  .page-title {
+    font-family: var(--display);
+    font-size: clamp(2rem, 4.5vw, 3.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin-top: 0.85rem;
+    color: var(--ink);
+  }
+  .lead {
+    margin-top: 1.25rem;
+    font-size: 1.12rem;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+  .prose-block {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: var(--hair);
+  }
+  .prose-block h2 {
+    font-family: var(--display);
+    font-size: 1.45rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.9rem;
+    color: var(--ink);
+  }
+  .prose-block p {
+    margin-bottom: 1rem;
+    color: var(--ink-soft);
+  }
+  .prose-block ul {
+    display: grid;
+    gap: 0.85rem;
+    padding-left: 1.25rem;
+    color: var(--ink-soft);
+  }
+  .prose-block a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    color: var(--ink);
+  }
+  .prose-block a:hover { opacity: 0.72; }
+</style>
